@@ -11,6 +11,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.7.6] - 2026-12-11
+
+### Fixed
+
+- Update module golang.org/x/sys to v0.51.0 (#94)
+
 ## [0.7.5] - 2026-12-09
 
 ### Maintenance
@@ -353,7 +359,8 @@ First release.
 - GNOME on Wayland only. KDE and wlroots support the Wayland idle protocols, so upstream
   xscreensaver 6.11+ works there natively.
 
-[Unreleased]: https://github.com/c-premus/retrosaver/compare/v0.7.5...HEAD
+[Unreleased]: https://github.com/c-premus/retrosaver/compare/v0.7.6...HEAD
+[0.7.6]: https://github.com/c-premus/retrosaver/compare/v0.7.5...v0.7.6
 [0.7.5]: https://github.com/c-premus/retrosaver/compare/v0.7.4...v0.7.5
 [0.7.4]: https://github.com/c-premus/retrosaver/compare/v0.7.3...v0.7.4
 [0.7.3]: https://github.com/c-premus/retrosaver/compare/v0.7.2...v0.7.3
